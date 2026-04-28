@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>摸鱼指挥中心</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell pet-mode" id="app">
+      <section class="pet-panel" aria-label="摸鱼桌面宠物">
+        <div class="drag-bar">
+          <span class="mini-title">摸鱼指数</span>
+          <div class="window-actions no-drag" aria-label="窗口操作">
+            <button class="top-action" id="settingsBtn" title="设置">⚙</button>
+            <button class="top-action close-action" id="closeBtn" title="关闭">×</button>
+          </div>
+        </div>
+
+        <div class="pet" aria-label="摸鱼宠物头像">
+          <img id="mascotImg" src="./assets/mascot-moyu.png" alt="" />
+          <span class="pet-badge" id="modeLabel">摸鱼中</span>
+        </div>
+
+        <div class="index-card" aria-label="摸鱼指数">
+          <div class="score-copy">
+            <span>当前指数</span>
+            <strong id="scoreBadge">82%</strong>
+            <em id="scoreTone">适合低强度假装忙碌</em>
+          </div>
+          <div class="score-ring" id="scoreRing" aria-hidden="true">
+            <span></span>
+          </div>
+        </div>
+
+        <div class="workday-panel">
+          <div class="workday-head">
+            <span>今日进度</span>
+            <strong id="clockLabel">--:--</strong>
+          </div>
+          <div class="meter" aria-label="今日进度">
+            <span id="dayProgress"></span>
+          </div>
+        </div>
+
+        <p class="quip" id="quipText">正在计算最优假装忙碌姿势...</p>
+
+        <div class="actions no-drag">
+          <button id="excuseBtn">借口</button>
+          <button id="bossBtn">老板来了</button>
+        </div>
+
+        <div class="settings-popover no-drag" id="settingsPanel" aria-label="设置">
+          <div class="settings-head">
+            <strong>设置</strong>
+            <button id="settingsCloseBtn" title="关闭设置">x</button>
+          </div>
+
+          <label class="field">
+            <span>下班时间</span>
+            <input type="time" id="offWorkInput" value="18:00" />
+          </label>
+
+          <label class="field">
+            <span>老板来了文件</span>
+            <button id="chooseFileBtn" type="button">选择本地文件</button>
+          </label>
+
+          <p class="file-path" id="bossFileLabel">未选择文件</p>
+        </div>
+      </section>
+
+      <section class="boss-panel" aria-label="数据分析看板">
+        <div class="boss-top">
+          <div>
+            <p class="eyebrow">Realtime Ops</p>
+            <h1>业务数据监控台</h1>
+          </div>
+          <button class="no-drag" id="backBtn">返回</button>
+        </div>
+
+        <div class="kpis">
+          <article>
+            <span>转化效率</span>
+            <strong>87.4%</strong>
+            <em>+12.8%</em>
+          </article>
+          <article>
+            <span>处理队列</span>
+            <strong>1,248</strong>
+            <em>实时同步</em>
+          </article>
+          <article>
+            <span>风险事件</span>
+            <strong>3</strong>
+            <em>低风险</em>
+          </article>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="chart-card">
+            <div class="chart-title">
+              <span>趋势分析</span>
+              <b>近 7 日</b>
+            </div>
+            <div class="chart">
+              <span style="height: 42%"></span>
+              <span style="height: 58%"></span>
+              <span style="height: 51%"></span>
+              <span style="height: 72%"></span>
+              <span style="height: 67%"></span>
+              <span style="height: 83%"></span>
+              <span style="height: 76%"></span>
+            </div>
+          </div>
+
+          <div class="table-card">
+            <div class="chart-title">
+              <span>任务流</span>
+              <b>自动刷新</b>
+            </div>
+            <table>
+              <tbody>
+                <tr><td>数据清洗</td><td>Running</td><td>94%</td></tr>
+                <tr><td>指标回填</td><td>Queued</td><td>61%</td></tr>
+                <tr><td>异常复核</td><td>Review</td><td>38%</td></tr>
+                <tr><td>报表生成</td><td>Done</td><td>100%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="file-back-panel no-drag" aria-label="返回">
+        <button id="fileBackBtn">Back</button>
+      </section>
+    </main>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>

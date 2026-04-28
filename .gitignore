@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+dist/
+npm-debug.log*
+*.log
+src/renderer/assets/mascot-source.png
+src/renderer/assets/mascot.png
+src/renderer/assets/mascot-expressions-source.png
+src/renderer/assets/mascot-expressions.png
